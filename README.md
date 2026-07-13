@@ -1,4 +1,4 @@
-# In weather forecasting, secondary variables such as humidity, wind speed, pressure, solar ra-
+In weather forecasting, secondary variables such as humidity, wind speed, pressure, solar ra-
 diation, and cloud amount contain distinct relationships with and predictive information about a
 primary target such as temperature. Rather than immediately combining all variables into a sin-
 gle global representation, this study proposes first learning the temporal relationship between
